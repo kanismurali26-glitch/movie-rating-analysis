@@ -92,5 +92,4 @@ movie-rating-analysis/
 
 
 
-![Genre Popularity and Ratings](outputs/charts/genre_popularity_and_ratings.png)
-![Rating Trends Over Time](outputs/charts/rating_trends_over_time.png)
+
