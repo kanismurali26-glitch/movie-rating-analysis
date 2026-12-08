@@ -1,15 +1,16 @@
-# 🎬 Movie Rating Analysis
+CIS833
+🎬 Movie Rating Analysis
 
-A complete, beginner-friendly Data Science project that analyzes movie ratings, audience popularity, genre performance, director rankings, and historical rating trends using **Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, and Streamlit**.
+A complete, beginner-friendly Data Science project that analyzes movie ratings, audience popularity, genre performance, director rankings, and historical rating trends using Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, and Streamlit.
 
-## 🎯 Project Objective
+🎯 Project Objective
 - Inspect and clean raw movie data (duplicates, missing values, inconsistent formatting).
 - Identify the highest-rated movies (using IMDb-style Bayesian Weighted Rating) and most popular movies (by vote count).
 - Compare genres, runtimes, and top directors.
 - Analyze rating and production trends over time and feature correlations.
-- Present insights through an interactive **Streamlit** dashboard and a **Jupyter Notebook**.
+- Present insights through an interactive Streamlit dashboard and a Jupyter Notebook.
 
-## 📁 Project Structure
+📁 Project Structure
 
 ```text
 movie-rating-analysis/
@@ -37,7 +38,7 @@ movie-rating-analysis/
 └── run_pipeline.py                 # End-to-end CLI pipeline runner
 ```
 
-## 📊 Dataset Columns
+ 📊 Dataset Columns
 - `Movie ID` — Unique movie identifier
 - `Movie Title` — Title of the movie
 - `Genre` — Primary genre (`Action`, `Drama`, `Comedy`, `Sci-Fi`, `Thriller`, `Animation`, `Romance`, `Horror`, `Adventure`, `Documentary`)
@@ -47,10 +48,10 @@ movie-rating-analysis/
 - `Duration` — Runtime in minutes
 - `Director` — Film director
 
-## 🛠️ Technologies Used
+🛠️ Technologies Used
 `Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Streamlit` · `Jupyter Notebook` · `Pytest`
 
-## 🚀 Quick Start
+🚀 Quick Start
 
 1. **Create and activate a virtual environment:**
    - **Windows (PowerShell):**
@@ -64,32 +65,32 @@ movie-rating-analysis/
      source .venv/bin/activate
      ```
 
-2. **Install dependencies:**
+2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. **Run the complete Data Science pipeline:**
+3. Run the complete Data Science pipeline:
    ```bash
    python run_pipeline.py
    ```
 
-4. **Launch the interactive Streamlit dashboard:**
+4. Launch the interactive Streamlit dashboard:
    ```bash
    streamlit run app.py
    ```
 
-5. **Open the Jupyter Notebook:**
+5. Open the Jupyter Notebook:
    ```bash
    jupyter notebook notebooks/movie_rating_analysis.ipynb
    ```
 
-6. **Run automated tests:**
+6. Run automated tests:
    ```bash
    pytest -v
    ```
 
-## 📈 Sample Visualizations
+
 
 ![Genre Popularity and Ratings](outputs/charts/genre_popularity_and_ratings.png)
 ![Rating Trends Over Time](outputs/charts/rating_trends_over_time.png)
